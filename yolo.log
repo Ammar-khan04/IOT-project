@@ -1,0 +1,211 @@
+/Users/dev/Desktop/IoT_Python-master/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/dev/Desktop/IoT_Python-master/main.py:19: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  mqtt_client = mqtt.Client()
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "train"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": [{"class_name": "person"}]}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
+[MQTT] Published: {"detections": []}
